@@ -1,0 +1,17 @@
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.FormLogin.resources
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.FormStokMobil.resources
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.vbproj.GenerateResource.cache
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.AssemblyInfoInputs.cache
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.AssemblyInfo.vb
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.vbproj.CoreCompileInputs.cache
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\bin\Debug\net10.0-windows\AplikasiDealerMobil.exe
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\bin\Debug\net10.0-windows\AplikasiDealerMobil.deps.json
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\bin\Debug\net10.0-windows\AplikasiDealerMobil.runtimeconfig.json
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\bin\Debug\net10.0-windows\AplikasiDealerMobil.dll
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\bin\Debug\net10.0-windows\AplikasiDealerMobil.pdb
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.dll
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\refint\AplikasiDealerMobil.dll
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.pdb
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\AplikasiDealerMobil.genruntimeconfig.cache
+C:\Users\VICTUS\source\repos\AplikasiDealerMobil\AplikasiDealerMobil\obj\Debug\net10.0-windows\ref\AplikasiDealerMobil.dll
